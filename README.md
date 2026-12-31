@@ -10,23 +10,29 @@ Junior Backend Developer specializing in C# and ASP.NET Core, with hands-on expe
 
 ## Tech Stack
 
-<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Programming</strong><br />
-.NET Core / ASP.NET (REST APIs &amp; MVC) &nbsp;·&nbsp; C# / .NET 6+</p>
+<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Backend Development</strong><br />
+C# &nbsp;·&nbsp; .NET &nbsp;·&nbsp; ASP.NET Core Web API &nbsp;·&nbsp; ASP.NET Core MVC &nbsp;·&nbsp; RESTful APIs</p>
 
-<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Database &amp; ORMs</strong><br />
-Sql (PostgreSQL, SQL Server) &nbsp;·&nbsp; ADO.NET &amp; Dapper &amp; EF Core</p>
+<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Software Architecture &amp; Design</strong><br />
+Clean Architecture &nbsp;·&nbsp; CQRS &nbsp;·&nbsp; SOLID Principles &nbsp;·&nbsp; Design Patterns</p>
 
-<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Web Development</strong><br />
-TypeScript &amp; Tailwind &nbsp;·&nbsp; HTML5 &amp; CSS3 &nbsp;·&nbsp; Angular</p>
+<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Databases &amp; Data Access</strong><br />
+SQL &nbsp;·&nbsp; PostgreSQL &nbsp;·&nbsp; Microsoft SQL Server &nbsp;·&nbsp; Entity Framework Core &nbsp;·&nbsp; Dapper &nbsp;·&nbsp; ADO.NET</p>
 
-<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Architecture</strong><br />
-Clean Architecture &amp; CQRS &nbsp;·&nbsp; SOLID Principles &nbsp;·&nbsp; Design Patterns</p>
-
-<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Testing</strong><br />
-Unit Testing &nbsp;·&nbsp; Integration Testing &nbsp;·&nbsp; API Testing (Postman, xUnit, NSubstitute, FluentAssertions)</p>
-
-<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Tools &amp; DevOps</strong><br />
-Git &amp; GitHub &nbsp;·&nbsp; Docker &amp; Docker Compose &nbsp;·&nbsp; Visual Studio 22 &amp; 26 &nbsp;·&nbsp; VS Code &nbsp;·&nbsp; Rider &nbsp;·&nbsp; Deployment &amp; Hosting (Netlify, MonsterASP.NET)</p>
-
-<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Security</strong><br />
+<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Authentication &amp; Authorization</strong><br />
 ASP.NET Core Identity &nbsp;·&nbsp; JWT Bearer Authentication &nbsp;·&nbsp; OAuth 2.0 (Google)</p>
+
+<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Software Testing</strong><br />
+Unit Testing &nbsp;·&nbsp; Integration Testing &nbsp;·&nbsp; API Testing &nbsp;·&nbsp; Postman</p>
+
+<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>DevOps &amp; Deployment</strong><br />
+Docker &nbsp;·&nbsp; Docker Compose &nbsp;·&nbsp; Netlify &nbsp;·&nbsp; MonsterASP.NET</p>
+
+<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Version Control</strong><br />
+Git &nbsp;·&nbsp; GitHub</p>
+
+<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Frontend Development</strong><br />
+Angular &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; HTML5 &nbsp;·&nbsp; CSS3 &nbsp;·&nbsp; Tailwind CSS</p>
+
+<p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Development Environments</strong><br />
+Visual Studio &nbsp;·&nbsp; Visual Studio Code &nbsp;·&nbsp; JetBrains Rider</p>
