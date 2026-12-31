@@ -11,7 +11,7 @@ Junior Backend Developer specializing in C# and ASP.NET Core, with hands-on expe
 ## Tech Stack
 
 <p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Programming</strong><br />
-.NET Core / ASP.NET (REST APIs &amp; MVC) &nbsp;·&nbsp; C# / .NET 6+ &nbsp;·&nbsp; 67</p>
+.NET Core / ASP.NET (REST APIs &amp; MVC) &nbsp;·&nbsp; C# / .NET 6+</p>
 
 <p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Database &amp; ORMs</strong><br />
 Sql (PostgreSQL, SQL Server) &nbsp;·&nbsp; ADO.NET &amp; Dapper &amp; EF Core</p>
