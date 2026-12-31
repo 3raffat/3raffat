@@ -13,6 +13,7 @@ const ordered = rows => [...rows].sort((a,b) => a.displayOrder - b.displayOrder)
 function techStack(skills, blocks) {
   const groups = new Map();
   for (const skill of ordered(skills)) {
+    if (skill.showOnGitHub === false) continue;
     const category = clean(skill.categoryName) || 'Other';
     if (!groups.has(category)) groups.set(category, []);
     groups.get(category).push(html(skill.name).replace(/\s+,/g, ','));
