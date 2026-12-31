@@ -26,7 +26,7 @@ ASP.NET Core Identity &nbsp;·&nbsp; JWT Bearer Authentication &nbsp;·&nbsp; OA
 Unit Testing &nbsp;·&nbsp; Integration Testing &nbsp;·&nbsp; API Testing &nbsp;·&nbsp; Postman</p>
 
 <p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>DevOps &amp; Deployment</strong><br />
-Docker &nbsp;·&nbsp; Docker Compose &nbsp;·&nbsp; Netlify &nbsp;·&nbsp; MonsterASP.NET</p>
+Docker &nbsp;·&nbsp; Docker Compose &nbsp;·&nbsp; Netlify &nbsp;·&nbsp; MonsterASP.NET &nbsp;·&nbsp; Github Actions</p>
 
 <p><img src="./assets/prompt.svg" alt="" width="16" height="16" /> &nbsp;<strong>Version Control</strong><br />
 Git &nbsp;·&nbsp; GitHub</p>
